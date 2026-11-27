@@ -107,7 +107,7 @@ It uses YOLOv8n for animal detection and Raspberry Pi for processing and control
 
 ## 📄 Project Presentation
 
-[View Complete Project Presentation](Project-Presentation.pdf)
+[View Complete Project Presentation](file:///C:/Users/ASUS%20ROG/Documents/SMART%20SMELL%20DIFFUSER%20FOR%20FARM%20PROTECTION.pdf)
 
 ---
 
